@@ -1,0 +1,22 @@
+# Secrets — NEVER commit
+.env
+.streamlit/secrets.toml
+profile/resume.txt
+profile/*.pdf
+profile/*.docx
+
+# Data
+*.db
+*.sqlite
+data/
+.pw-profile/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

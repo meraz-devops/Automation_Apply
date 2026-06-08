@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────
+#  Aapki job-search preferences. Edit kar lo.
+# ─────────────────────────────────────────────────────────────
+
+profile:
+  name: "Aditya"
+  title: "DevOps Engineer"
+  email: "Aditya@bol7.com"
+  phone: ""                 # optional, drafts mein use hoga
+  linkedin: ""              # optional, e.g. https://linkedin.com/in/...
+  location: "India"
+
+search:
+  # Role keywords — jo bhi match kare
+  keywords:
+    - "DevOps Engineer"
+    - "Site Reliability Engineer"
+    - "Platform Engineer"
+    - "Cloud Engineer"
+  # Experience filter (years). Jobs jinme isse zyada maanga ho, skip.
+  max_experience_years: 2
+  # Locations / remote
+  locations:
+    - "Remote"
+    - "India"
+  # Minimum match score (0-100) to keep a job
+  min_match_score: 55
+
+sources:
+  remote_boards: true       # RemoteOK + Remotive (safe public APIs)
+  linkedin: true            # uses YOUR logged-in browser, human-paced
+  # Indeed/Glassdoor: discovery only via browser; auto-apply OFF by design
+
+linkedin:
+  # Kitni jobs scan karni hain ek run mein (human-paced, slow)
+  max_jobs_per_run: 15
+  # Seconds between actions (human-like delay)
+  min_delay: 3
+  max_delay: 8
+
+email:
+  # Aap draft review karke bhejoge. Auto-send default OFF (safe).
+  auto_send: false
+  templates_tone: "professional"   # professional | concise | enthusiastic
